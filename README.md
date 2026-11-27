@@ -1,4 +1,3 @@
-```markdown
 <div align="center">
 
 # ⚙️ CPU Scheduling Visualizer & Simulator
